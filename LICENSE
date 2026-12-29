@@ -1,3 +1,19 @@
+ONLY THE SOURCE CODE IN THIS REPOSITORY IS OPEN SOURCE.
+
+The Apache License 2.0 below covers the source code and build scripts: the
+.hx, .lua and .bat files and Project.xml. The code is based on Psych Engine.
+
+It does not cover the artwork, animations, music, sound, voices, charts, video,
+text, names or logos made for this mod. All rights in that material are
+reserved by the mod's creators. You may not copy, modify, redistribute or
+reuse it without their written permission.
+
+Files that come from Friday Night Funkin', Psych Engine or other projects,
+including fonts and third-party libraries, belong to their owners and stay
+under their own terms.
+
+------------------------------------------------------------------------------
+
 Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/

@@ -94,3 +94,11 @@ _____________________________________
 * Some stuff based on Week 7's changes has been put in (Background colors on Freeplay, Note splashes)
 * You can reset your Score on Freeplay/Story Mode by pressing Reset button.
 * You can listen to a song or adjust Scroll Speed/Damage taken/etc. on Freeplay by pressing Space.
+
+## License
+
+**Only the source code is open source**, under the [Apache License 2.0](LICENSE). It is based on Psych Engine.
+
+The artwork, animations, music, sound, voices, charts, video and text made for this mod are **all rights reserved** by its creators. Please don't copy, modify or reuse them without permission.
+
+Files from Friday Night Funkin', Psych Engine and other projects stay under their own terms.
